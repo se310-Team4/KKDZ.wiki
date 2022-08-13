@@ -1,8 +1,9 @@
-GitHub automatically generates a summary, which is [available here](https://github.com/se310-Team4/KKDZ/graphs/contributors).
+<!-- GitHub automatically generates a summary, which is [available here](https://github.com/se310-Team4/KKDZ/graphs/contributors) -->
+<!-- ^ this line is hidden because that stats page is skewed by 2 large json files that i (kyle) commited -->
 
 Click on each person's name in the table to view their contributions, as determined by GitHub. The list of commits is kept in sync with this table.
 
-<!-- last updated when `main` was at `8bb7f0c` -->
+<!-- last updated when `main` was at `f6ebed` -->
 
 <table>
   <thead>
@@ -25,11 +26,13 @@ Click on each person's name in the table to view their contributions, as determi
           <li><a href="https://github.com/se310-Team4/KKDZ/pull/57">#57</a> Fix Build & Test badge not showing</li>
           <li><a href="https://github.com/se310-Team4/KKDZ/pull/59">#59</a> Pick a secret word and colour tiles accordingly</li>
           <li><a href="https://github.com/se310-Team4/KKDZ/pull/60">#60</a> Colour a tile incorrectly 8% of the time</li>
+          <li><a href="https://github.com/se310-Team4/KKDZ/pull/73">#73</a> Stop accepting words and display the secret word</li>
         </ul>
       </td>
       <td>
         <ul>
           <li>Create logo and brand design</li>
+          <li><a href="https://github.com/se310-Team4/KKDZ/pull/70">#70</a> Application renamed to BrainGain</li>
         </ul>
       </td>
       <td>
@@ -39,11 +42,17 @@ Click on each person's name in the table to view their contributions, as determi
           <li><a href="https://github.com/se310-Team4/KKDZ/pull/27">#27</a> fix the sonarcloud configuration</li>
           <li><a href="https://github.com/se310-Team4/KKDZ/pull/65">#65</a> create UI scaffold for Capidle</li>
           <li><a href="https://github.com/se310-Team4/KKDZ/pull/67">#67</a> fix more issues with the sonarcloud config</li>
+          <li><a href="https://github.com/se310-Team4/KKDZ/pull/71">#71</a> Add a navbar to every page</li>
+          <li><a href="https://github.com/se310-Team4/KKDZ/pull/69">#69</a> fix broken README badges and add extra badges</li>
+          <li><a href="https://github.com/se310-Team4/KKDZ/pull/72">#72</a> fix Sonarcloud not detecting PRs</li>
+          <li><a href="https://github.com/se310-Team4/KKDZ/pull/74">#74</a> generate database for capidle</li>
         </ul>
       </td>
       <td>
         <ul>
           <li>Create GitHub repo</li>
+          <li><a href="https://github.com/se310-Team4/KKDZ/pull/62">#62</a> Create the UI of 2048</li>
+          <li><a href="https://github.com/se310-Team4/KKDZ/pull/76">#76</a> Implement the grid and tiles</li>
         </ul>
       </td>
     </tr>
