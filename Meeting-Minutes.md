@@ -38,7 +38,8 @@
   - [x] We raised [issue #55](https://github.com/se310-Team4/KKDZ/issues/55), regarding a broken image in the README
 
 ## Meeting 3 (9pm, Monday 15 August)
- - agenda TBC
+ - [x] general check in. everything is going smoothly. not much to discuss
+ - [x] we discussed the demo during the lab session, which was recently announced
 
 ## Meeting 4 (9pm, Monday 22 August)
  - agenda TBC
