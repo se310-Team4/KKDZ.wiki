@@ -3,6 +3,8 @@
 
 Click on each person's name in the table to view their contributions, as determined by GitHub. The list of commits is kept in sync with this table.
 
+Each team member is responsible for one of the three mini-games: Liedle (Destiny), Capidle (Kyle) and 2048 Expert (Zihan). The exception is Kiran, who worked on the homepage. 
+
 <!-- last updated when `main` was at `f6ebed` -->
 
 <table>
