@@ -5,7 +5,7 @@ Click on each person's name in the table to view their contributions, as determi
 
 Each team member is responsible for one of the three mini-games: Liedle (Destiny), Capidle (Kyle) and 2048 Expert (Zihan). The exception is Kiran, who worked on the homepage. 
 
-<!-- last updated when `main` was at `f6ebed` -->
+<!-- last updated when `main` was at `e48263` -->
 
 <table>
   <thead>
@@ -29,6 +29,9 @@ Each team member is responsible for one of the three mini-games: Liedle (Destiny
           <li><a href="https://github.com/se310-Team4/KKDZ/pull/59">#59</a> Pick a secret word and colour tiles accordingly</li>
           <li><a href="https://github.com/se310-Team4/KKDZ/pull/60">#60</a> Colour a tile incorrectly 8% of the time</li>
           <li><a href="https://github.com/se310-Team4/KKDZ/pull/73">#73</a> Stop accepting words and display the secret word</li>
+          <li><a href="https://github.com/se310-Team4/KKDZ/pull/76">#76</a> Create help dialogue for Liedle</li>
+          <li><a href="https://github.com/se310-Team4/KKDZ/pull/80">#80</a> Add replay button</li>
+          <li><a href="https://github.com/se310-Team4/KKDZ/pull/84">#84</a> Add a larger dictionary to Liedle</li>
         </ul>
       </td>
       <td>
@@ -48,13 +51,22 @@ Each team member is responsible for one of the three mini-games: Liedle (Destiny
           <li><a href="https://github.com/se310-Team4/KKDZ/pull/69">#69</a> fix broken README badges and add extra badges</li>
           <li><a href="https://github.com/se310-Team4/KKDZ/pull/72">#72</a> fix Sonarcloud not detecting PRs</li>
           <li><a href="https://github.com/se310-Team4/KKDZ/pull/74">#74</a> generate database for capidle</li>
+          <li><a href="https://github.com/se310-Team4/KKDZ/pull/79">#79</a> integrate embedded map and check whether guesses are correct</li>
+          <li><a href="https://github.com/se310-Team4/KKDZ/pull/85">#85</a> Implement help modal for Capidle</li>
+          <li><a href="https://github.com/se310-Team4/KKDZ/pull/86">#86</a> add the standard navbar to 2048 expert</li>
+          <li><a href="https://github.com/se310-Team4/KKDZ/pull/96">#96</a> create autocomplete for Capidle</li>
         </ul>
       </td>
       <td>
         <ul>
           <li>Create GitHub repo</li>
           <li><a href="https://github.com/se310-Team4/KKDZ/pull/62">#62</a> Create the UI of 2048</li>
-          <li><a href="https://github.com/se310-Team4/KKDZ/pull/76">#76</a> Implement the grid and tiles</li>
+          <li><a href="https://github.com/se310-Team4/KKDZ/pull/77">#77</a> Implement the grid and tiles</li>
+          <li><a href="https://github.com/se310-Team4/KKDZ/pull/87">#87</a> User's operations associate with Keyboard</li>
+          <li><a href="https://github.com/se310-Team4/KKDZ/pull/88">#88</a> Add localstorage with score display & implement merge function</li>
+          <li><a href="https://github.com/se310-Team4/KKDZ/pull/91">#91</a> Add states check for Win state and Lost state</li>
+          <li><a href="https://github.com/se310-Team4/KKDZ/pull/92">#92</a> Add colour to discriminate tiles</li>
+          <li><a href="https://github.com/se310-Team4/KKDZ/pull/93">#93</a> Add help dialogue to 2048 Expert</li>
         </ul>
       </td>
     </tr>
