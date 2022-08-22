@@ -5,7 +5,7 @@ Click on each person's name in the table to view their contributions, as determi
 
 Each team member is responsible for one of the three mini-games: Liedle (Destiny), Capidle (Kyle) and 2048 Expert (Zihan). The exception is Kiran, who worked on the homepage. 
 
-<!-- last updated when `main` was at `e48263` -->
+<!-- last updated when `main` was at `202c50f` -->
 
 <table>
   <thead>
@@ -32,12 +32,18 @@ Each team member is responsible for one of the three mini-games: Liedle (Destiny
           <li><a href="https://github.com/se310-Team4/KKDZ/pull/76">#76</a> Create help dialogue for Liedle</li>
           <li><a href="https://github.com/se310-Team4/KKDZ/pull/80">#80</a> Add replay button</li>
           <li><a href="https://github.com/se310-Team4/KKDZ/pull/84">#84</a> Add a larger dictionary to Liedle</li>
+          <li><a href="https://github.com/se310-Team4/KKDZ/pull/84">#104</a> Refactoring, renaming, autoformatting, typos etc</li>
+          <li><a href="https://github.com/se310-Team4/KKDZ/pull/84">#105</a> Reduce code duplication closes</li>
+          <li><a href="https://github.com/se310-Team4/KKDZ/pull/84">#106</a> Add installation note for Cypress in the README</li>
         </ul>
       </td>
       <td>
         <ul>
           <li>Create logo and brand design</li>
           <li><a href="https://github.com/se310-Team4/KKDZ/pull/70">#70</a> Application renamed to BrainGain</li>
+          <li><a href="https://github.com/se310-Team4/KKDZ/pull/78">#78</a> Home layout upgrade</li>
+          <li><a href="https://github.com/se310-Team4/KKDZ/pull/100">#100</a> Application-wide visual update</li>
+          <li>Create logos for each mini game</li>
         </ul>
       </td>
       <td>
