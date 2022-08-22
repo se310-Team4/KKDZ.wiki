@@ -42,4 +42,5 @@
  - [x] we discussed the demo during the lab session, which was recently announced
 
 ## Meeting 4 (9pm, Monday 22 August)
- - agenda TBC
+ - [x] nothing much to discuss since our project is just about complete
+ - [x] we decided who would be attending the demo tomorrow
