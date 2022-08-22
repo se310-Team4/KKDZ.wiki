@@ -44,6 +44,7 @@ Each team member is responsible for one of the three mini-games: Liedle (Destiny
           <li><a href="https://github.com/se310-Team4/KKDZ/pull/78">#78</a> Home layout upgrade</li>
           <li><a href="https://github.com/se310-Team4/KKDZ/pull/100">#100</a> Application-wide visual update</li>
           <li>Create logos for each mini game</li>
+          <li><a href="https://github.com/se310-Team4/KKDZ/pull/107">#107</a> Homepage information update</li>
         </ul>
       </td>
       <td>
