@@ -32,9 +32,9 @@ Each team member is responsible for one of the three mini-games: Liedle (Destiny
           <li><a href="https://github.com/se310-Team4/KKDZ/pull/76">#76</a> Create help dialogue for Liedle</li>
           <li><a href="https://github.com/se310-Team4/KKDZ/pull/80">#80</a> Add replay button</li>
           <li><a href="https://github.com/se310-Team4/KKDZ/pull/84">#84</a> Add a larger dictionary to Liedle</li>
-          <li><a href="https://github.com/se310-Team4/KKDZ/pull/84">#104</a> Refactoring, renaming, autoformatting, typos etc</li>
-          <li><a href="https://github.com/se310-Team4/KKDZ/pull/84">#105</a> Reduce code duplication closes</li>
-          <li><a href="https://github.com/se310-Team4/KKDZ/pull/84">#106</a> Add installation note for Cypress in the README</li>
+          <li><a href="https://github.com/se310-Team4/KKDZ/pull/104">#104</a> Refactoring, renaming, autoformatting, typos etc</li>
+          <li><a href="https://github.com/se310-Team4/KKDZ/pull/105">#105</a> Reduce code duplication closes</li>
+          <li><a href="https://github.com/se310-Team4/KKDZ/pull/106">#106</a> Add installation note for Cypress in the README</li>
         </ul>
       </td>
       <td>
@@ -63,6 +63,7 @@ Each team member is responsible for one of the three mini-games: Liedle (Destiny
           <li><a href="https://github.com/se310-Team4/KKDZ/pull/85">#85</a> Implement help modal for Capidle</li>
           <li><a href="https://github.com/se310-Team4/KKDZ/pull/86">#86</a> add the standard navbar to 2048 expert</li>
           <li><a href="https://github.com/se310-Team4/KKDZ/pull/96">#96</a> create autocomplete for Capidle</li>
+          <li><a href="https://github.com/se310-Team4/KKDZ/pull/112">#112</a> document how to add a new mini game</li>
         </ul>
       </td>
       <td>
