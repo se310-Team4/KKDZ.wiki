@@ -82,3 +82,45 @@ Each team member is responsible for one of the three mini-games: Liedle (Destiny
   </tbody>
 </table>
 
+
+
+<table>
+  <thead>
+    <tr>
+      <th><a href="https://github.com/se310-Team4/KKDZ/commits?author=JosiahBull">Jo</a></th>
+      <th><a href="https://github.com/se310-Team4/KKDZ/commits?author=hmin697">Leonard</a></th>
+      <th><a href="https://github.com/se310-Team4/KKDZ/commits?author=atan958">Angelo</a></th>
+      <th><a href="https://github.com/se310-Team4/KKDZ/commits?author=Zasheus">Ryan</a></th>
+      <th><a href="https://github.com/se310-Team4/KKDZ/commits?author=lche262">Lang</a></th>
+  </thead>
+  <tbody>
+    <tr>
+      <td>
+        <ul>
+          hi
+        </ul>
+      </td>
+      <td>
+        <ul>
+          hi
+        </ul>
+      </td>
+      <td>
+        <ul>
+          hi
+        </ul>
+      </td>
+      <td>
+        <ul>
+          hi
+        </ul>
+      </td>
+      <td>
+        <ul>
+          hi
+        </ul>
+      </td>
+    </tr>
+  </tbody>
+</table>
+
