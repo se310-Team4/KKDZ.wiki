@@ -102,7 +102,8 @@ Each team member is responsible for one of the three mini-games: Liedle (Destiny
       </td>
       <td>
         <ul>
-          hi
+          <li><a href="https://github.com/se310-Team4/KKDZ/pull/124">#124</a> Added Best Scores to be logged and shown for all games</li>
+          <li><a href="https://github.com/se310-Team4/KKDZ/pull/125">#125</a> Made Liedle to pick up common words rather than just random words</li>
         </ul>
       </td>
       <td>
