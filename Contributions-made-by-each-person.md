@@ -118,7 +118,8 @@ Each team member is responsible for one of the three mini-games: Liedle (Destiny
       </td>
       <td>
         <ul>
-          hi
+          <li><a href="https://github.com/se310-Team4/KKDZ/pull/113">#113</a> Hide help modal once seen</li>
+          <li><a href="https://github.com/se310-Team4/KKDZ/pull/117">#117</a> Check mergeable tiles in check lose</li>
         </ul>
       </td>
     </tr>
