@@ -5,3 +5,4 @@
 | Kyle Hensel | [k-yle](https://github.com/k-yle)           | `khen193` |
 | Zihan Zhong | [Kanelmis](https://github.com/Kanelmis)     | `zzho680` |
 | Jo Bull | [JosiahBull](https://github.com/JosiahBull)     | `jbul738` |
+| Leonard Min | [hmin697](https://github.com/hmin697)       | `hmin697` |
