@@ -4,3 +4,4 @@
 | Kiran Chung | [k1dubv1](https://github.com/k1dubv1)       | `kchu391` |
 | Kyle Hensel | [k-yle](https://github.com/k-yle)           | `khen193` |
 | Zihan Zhong | [Kanelmis](https://github.com/Kanelmis)     | `zzho680` |
+| Jo Bull | [JosiahBull](https://github.com/JosiahBull)     | `jbul738` |
