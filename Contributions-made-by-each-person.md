@@ -107,7 +107,8 @@ Each team member is responsible for one of the three mini-games: Liedle (Destiny
       </td>
       <td>
         <ul>
-          hi
+          <li><a href="https://github.com/se310-Team4/KKDZ/pull/122">#122</a> Home page responsiveness</li>
+          <li><a href="https://github.com/se310-Team4/KKDZ/pull/130">#130</a> 2048 expert page responsiveness</li>
         </ul>
       </td>
       <td>
