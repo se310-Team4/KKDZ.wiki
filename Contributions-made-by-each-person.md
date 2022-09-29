@@ -113,7 +113,8 @@ Each team member is responsible for one of the three mini-games: Liedle (Destiny
       </td>
       <td>
         <ul>
-          hi
+          <li><a href="https://github.com/se310-Team4/KKDZ/pull/46">#46</a> Added fade animation when clicking on game from home screen</li>
+          <li><a href="https://github.com/se310-Team4/KKDZ/pull/47">#47</a> Added background animation effect in home screen</li>
         </ul>
       </td>
       <td>
