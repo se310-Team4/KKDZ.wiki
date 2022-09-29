@@ -97,7 +97,9 @@ Each team member is responsible for one of the three mini-games: Liedle (Destiny
     <tr>
       <td>
         <ul>
-          hi
+           <li><a href="https://github.com/se310-Team4/KKDZ/pull/116">#116</a> Fixed words with multiple identical letters would be colored incorrectly in liedle.</li>
+           <li><a href="https://github.com/se310-Team4/KKDZ/pull/118">#118</a> Fixed a bug where the 2048 tile was not generated on win condition in some browsers.</li>
+           <li><a href="https://github.com/se310-Team4/KKDZ/pull/115">#115</a> Fixed a bug in liedle where users can enter values while the help modal is still present.</li>
         </ul>
       </td>
       <td>
