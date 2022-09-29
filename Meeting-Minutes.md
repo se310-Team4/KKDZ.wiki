@@ -44,3 +44,13 @@
 ## Meeting 4 (9pm, Monday 22 August)
  - [x] nothing much to discuss since our project is just about complete
  - [x] we decided who would be attending the demo tomorrow
+
+# Team 6 Takeover
+
+## Meeting 0 (8pm, Wednesday 28th September)
+- [x] tasks allocated for the next 48 hours
+- [x] everyone to propose 2 issues, complete 2 prs, and review 2 prs.
+
+## Meeting 1 (7pm, Thursday 29th September)
+- [x] tasks allocated for demo
+- [x] slides jointly created
