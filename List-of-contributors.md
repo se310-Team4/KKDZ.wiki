@@ -8,3 +8,5 @@
 | Leonard Min | [hmin697](https://github.com/hmin697)       | `hmin697` |
 | Angelo Tangonan| [atan958](https://github.com/atan958)    | `atan958` |
 | Ryan Mardiono| [Zasheus](https://github.com/zasheus)    | `rmar990` |
+| Lang Cheng| [Lang Cheng](https://github.com/lche262)    | `lche262` |
+
