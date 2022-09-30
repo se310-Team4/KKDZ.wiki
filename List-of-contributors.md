@@ -6,4 +6,5 @@
 | Zihan Zhong | [Kanelmis](https://github.com/Kanelmis)     | `zzho680` |
 | Jo Bull | [JosiahBull](https://github.com/JosiahBull)     | `jbul738` |
 | Leonard Min | [hmin697](https://github.com/hmin697)       | `hmin697` |
-| Angelo Tangonan| [atan958](https://github.com/atan958)       | `atan958` |
+| Angelo Tangonan| [atan958](https://github.com/atan958)    | `atan958` |
+| Ryan Mardiono| [Zasheus](https://github.com/zasheus)    | `rmar990` |
