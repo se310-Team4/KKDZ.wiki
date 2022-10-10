@@ -147,9 +147,9 @@ Each team member is responsible for one of the three mini-games: Liedle (Destiny
     <tr>
       <td>
         <ul>
-           <li><a href="https://github.com/se310-Team4/KKDZ/pull/137">#137</a>Created a new memory game - Tactong!</li>
-           <li><a href="https://github.com/se310-Team4/KKDZ/pull/138">#138</a>Fix: add tactong to the best scores modal</li>
-           <li><a href="https://github.com/se310-Team4/KKDZ/pull/139">#139</a>Fix: fixed mishapen example images on homescreen</li>
+           <li><a href="https://github.com/se310-Team4/KKDZ/pull/137">#137</a> Created a new memory game - Tactong!</li>
+           <li><a href="https://github.com/se310-Team4/KKDZ/pull/138">#138</a> Fix: add tactong to the best scores modal</li>
+           <li><a href="https://github.com/se310-Team4/KKDZ/pull/139">#139</a> Fix: fixed mishapen example images on homescreen</li>
         </ul>
       </td>
       <td>
