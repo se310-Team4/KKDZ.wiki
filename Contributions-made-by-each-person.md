@@ -7,6 +7,8 @@ Each team member is responsible for one of the three mini-games: Liedle (Destiny
 
 <!-- last updated when `main` was at `202c50f` -->
 
+# A1
+
 <table>
   <thead>
     <tr>
@@ -82,7 +84,7 @@ Each team member is responsible for one of the three mini-games: Liedle (Destiny
   </tbody>
 </table>
 
-
+# A2
 
 <table>
   <thead>
@@ -131,3 +133,45 @@ Each team member is responsible for one of the three mini-games: Liedle (Destiny
   </tbody>
 </table>
 
+# A3
+<table>
+  <thead>
+    <tr>
+      <th><a href="https://github.com/se310-Team4/KKDZ/commits?author=JosiahBull">Jo</a></th>
+      <th><a href="https://github.com/se310-Team4/KKDZ/commits?author=hmin697">Leonard</a></th>
+      <th><a href="https://github.com/se310-Team4/KKDZ/commits?author=atan958">Angelo</a></th>
+      <th><a href="https://github.com/se310-Team4/KKDZ/commits?author=Zasheus">Ryan</a></th>
+      <th><a href="https://github.com/se310-Team4/KKDZ/commits?author=lche262">Lang</a></th>
+  </thead>
+  <tbody>
+    <tr>
+      <td>
+        <ul>
+           <li><a href="https://github.com/se310-Team4/KKDZ/pull/137">#137</a>Created a new memory game - Tactong!</li>
+           <li><a href="https://github.com/se310-Team4/KKDZ/pull/138">#138</a>Fix: add tactong to the best scores modal</li>
+           <li><a href="https://github.com/se310-Team4/KKDZ/pull/139">#139</a>Fix: fixed mishapen example images on homescreen</li>
+        </ul>
+      </td>
+      <td>
+        <ul>
+hi
+        </ul>
+      </td>
+      <td>
+        <ul>
+hi
+        </ul>
+      </td>
+      <td>
+        <ul>
+hi
+        </ul>
+      </td>
+      <td>
+        <ul>
+hi
+        </ul>
+      </td>
+    </tr>
+  </tbody>
+</table>
