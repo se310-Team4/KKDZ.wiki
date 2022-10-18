@@ -169,7 +169,8 @@ hi
       </td>
       <td>
         <ul>
-hi
+           <li><a href="https://github.com/se310-Team4/KKDZ/pull/150">#150</a> Create a share button for users to share their best scores on social Media</li>
+           <li><a href="https://github.com/se310-Team4/KKDZ/pull/159">#159</a> Update best score and sharing module for the new game poketiles</li>
         </ul>
       </td>
     </tr>
