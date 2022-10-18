@@ -159,9 +159,9 @@ hi
       </td>
       <td>
         <ul>
-           <li><a href="https://github.com/se310-Team4/KKDZ/pull/137">#137</a> Fix: fixed score incrementation for Tactong</li>
-           <li><a href="https://github.com/se310-Team4/KKDZ/pull/138">#138</a> Created a new pokemon-based game - Poketiles</li>
-           <li><a href="https://github.com/se310-Team4/KKDZ/pull/139">#139</a> Fix: fixed deployment issues for Poketiles</li>
+           <li><a href="https://github.com/se310-Team4/KKDZ/pull/143">#143</a> Fix: fixed score incrementation for Tactong</li>
+           <li><a href="https://github.com/se310-Team4/KKDZ/pull/148">#148</a> Created a new pokemon-based game - Poketiles</li>
+           <li><a href="https://github.com/se310-Team4/KKDZ/pull/161">#161</a> Fix: fixed deployment issues for Poketiles</li>
         </ul>
       </td>
       <td>
